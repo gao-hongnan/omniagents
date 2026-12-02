@@ -9,6 +9,8 @@ the bump rules and the release workflow.
 
 ## [Unreleased]
 
+## [1.5.0] - 2026-12-02
+
 ### Added
 
 - **`omniagents-pedagogy:socratic-tutor`, by Jane Street** — a strict Socratic
