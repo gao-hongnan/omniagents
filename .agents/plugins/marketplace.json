@@ -97,12 +97,14 @@
     {
       "name": "omniagents-pedagogy",
       "source": "./plugins/pedagogy",
-      "description": "Incremental teaching skill: structured Socratic dialogue for deep code understanding via /coding-teacher",
+      "description": "Socratic teaching skills: /coding-teacher for verified, incremental understanding of code, and socratic-tutor (vendored from janestreet/agent_skills, MIT) for strict tutoring to mastery on any topic",
       "category": "learning",
       "keywords": [
         "teaching",
         "pedagogy",
         "learning",
+        "socratic",
+        "tutoring",
         "debugging",
         "code-review"
       ]

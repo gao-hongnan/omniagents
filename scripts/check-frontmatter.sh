@@ -32,8 +32,16 @@ def frontmatter(text):
     return None
 
 
+def unquote(value):
+    """Strip YAML flow-scalar quotes: `name: "x"` and `name: 'x'` both mean x."""
+    if len(value) >= 2 and value[0] == value[-1] and value[0] in "\"'":
+        inner = value[1:-1]
+        return inner.replace("''", "'") if value[0] == "'" else inner.replace('\\"', '"')
+    return value
+
+
 def field(fm_lines, key):
-    """Return the scalar value for `key`, unfolded like YAML folding would."""
+    """Return the scalar value for `key`, unfolded and unquoted like YAML would."""
     value_lines = []
     collecting = False
     for line in fm_lines:
@@ -57,7 +65,7 @@ def field(fm_lines, key):
                 break
     while value_lines and not value_lines[-1]:
         value_lines.pop()
-    return " ".join(part for part in value_lines if part)
+    return unquote(" ".join(part for part in value_lines if part))
 
 
 skills = sorted(glob.glob("plugins/*/skills/*/SKILL.md"))

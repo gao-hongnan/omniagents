@@ -82,7 +82,7 @@ for the authoritative pages.
 | `playwright`                 | MCP (stdio)      | Browser automation + accessibility-tree page snapshots                                                                                                                                                 | Node.js 18+ on PATH                                                                             |
 | `notifications`              | Hooks            | macOS banner + sound when Claude needs attention                                                                                                                                                       | macOS                                                                                           |
 | `doc-drift`                  | Hooks            | Prompts Claude to review docs for drift after code changes (broken refs, stale line numbers, snippets, diagrams)                                                                                       | `git` + `bash`                                                                                  |
-| `omniagents-pedagogy`        | Skills           | `omniagents-pedagogy:coding-teacher` — `/coding-teacher [topic]` starts an incremental Socratic teaching session                                                                                       | —                                                                                               |
+| `omniagents-pedagogy`        | Skills           | `omniagents-pedagogy:coding-teacher` — `/coding-teacher [topic]` starts an incremental Socratic teaching session; `omniagents-pedagogy:socratic-tutor` (vendored, by Jane Street) — strict tutoring to mastery on any topic: diagnostic, 0–5 skill map, one question at a time, spaced review, final assessment | —                                                                                               |
 | `omniagents-unknowns`        | Skills           | `omniagents-unknowns:blindspot-pass` — `/blindspot-pass [task/area]` surveys unfamiliar territory and reports your unknown unknowns, ending in a sharper prompt; `omniagents-unknowns:depth-pass` — `/depth-pass <prompt>` rewrites a task into its deeper, not bigger, version: a top professional's moves, the rawest material, named methods and tools, and a check other than you or the model | —                                                                                               |
 | `omniagents-devops`             | Skills           | `omniagents-devops:docker` — production Dockerfile/compose rulebook; `omniagents-devops:github-actions` — workflow/action production rulebook + named smell catalogue (permissions, SHA pinning, script injection, OIDC, reuse, gates); `omniagents-devops:terraform` — module hygiene + T1/T2/T3 tiering, routes deep failure-mode and state-surgery work to `terraform-skill`; `omniagents-devops:kong` — research-first Kong Gateway/Konnect playbook: anchors version/edition/mode/tool, routes decK vs kongctl vs KIC vs Terraform, and points at Kong's own bundled skills rather than freezing stances | `terraform-skill`                                                                               |
 | `terraform-skill` (external) | Skill            | `terraform-skill:terraform-skill` — deep Terraform/OpenTofu skill by Anton Babenko: failure-mode diagnosis, state surgery, migrations (Apache-2.0)                                                     | —                                                                                               |
@@ -796,6 +796,14 @@ OpenAI Codex documentation and sources for the
   `.claude-plugin/marketplace.json` and declared as a plugin dependency of
   `omniagents-devops`. `omniagents-devops:terraform` is a house-layer rulebook that
   routes deep failure-mode and state-surgery work to it instead of restating it.
+- **`omniagents-pedagogy:socratic-tutor`** is Jane Street's skill, vendored
+  byte-for-byte from
+  [janestreet/agent_skills](https://github.com/janestreet/agent_skills/tree/master/socratic-tutor)
+  (MIT, Jane Street Group, LLC) at commit `45a7e47`. The upstream license and
+  the provenance record sit next to the skill, in
+  `plugins/pedagogy/skills/socratic-tutor/LICENSE` and `ATTRIBUTION.md`. Jane
+  Street does not accept pull requests that change skill text. To update the
+  skill, re-import a newer upstream commit instead of editing the copy here.
 
 ## License
 

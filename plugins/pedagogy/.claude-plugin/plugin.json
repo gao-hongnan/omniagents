@@ -1,7 +1,7 @@
 {
   "name": "omniagents-pedagogy",
   "version": "1.4.0",
-  "description": "Incremental teaching skill for deep code understanding via Socratic dialogue",
+  "description": "Socratic teaching skills: incremental deep code understanding (coding-teacher) and any-topic tutoring to mastery (socratic-tutor, by Jane Street)",
   "author": {
     "name": "GAO Hongnan",
     "email": "hongnangao@gmail.com"
@@ -13,6 +13,8 @@
     "teaching",
     "pedagogy",
     "learning",
+    "socratic",
+    "tutoring",
     "debugging",
     "code-review"
   ],

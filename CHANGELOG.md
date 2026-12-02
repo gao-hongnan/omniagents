@@ -11,6 +11,17 @@ the bump rules and the release workflow.
 
 ### Added
 
+- **`omniagents-pedagogy:socratic-tutor`, by Jane Street** — a strict Socratic
+  tutor for any topic. It runs a diagnostic, tracks each subskill on a 0–5
+  skill map, and asks one question at a time until you pass a final
+  assessment. Claude can start it when you ask to be taught, tutored, quizzed,
+  or drilled, and `/socratic-tutor [topic]` starts it directly. Vendored
+  byte-for-byte from
+  [janestreet/agent_skills](https://github.com/janestreet/agent_skills) at
+  `45a7e47` (MIT, Jane Street Group, LLC). The upstream `LICENSE` and an
+  `ATTRIBUTION.md` sit in the skill directory, and the README credits Jane
+  Street.
+
 - **Evals in the official `claude plugin eval` format (gap H1)** — the reviewer
   (7 cases) and `depth-pass` (6 cases) suites are ported from the manual
   skill-creator `evals.json` layout to per-case directories (`prompt.md`,
@@ -54,6 +65,11 @@ the bump rules and the release workflow.
   the 1,536 per-skill cap (audit F2).
 
 ### Fixed
+
+- **`check-frontmatter.sh` reads quoted YAML values** — it kept the quotes in
+  `name: "socratic-tutor"` and reported a mismatch with the directory name. It
+  now strips YAML single and double quotes the way a YAML parser does, so a
+  vendored skill can stay byte-identical to its upstream.
 
 - **Catalogue hygiene (gap L1)** — deleted the orphaned `plugins/tech-lead/`
   directory (a bare manifest that was never listed in the marketplace and never
