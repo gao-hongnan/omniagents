@@ -9,6 +9,8 @@ the bump rules and the release workflow.
 
 ## [Unreleased]
 
+## [1.6.0] - 2026-12-06
+
 ### Added
 
 - `omniagents-writing:modern-html` builds offline, single-file HTML pages and
