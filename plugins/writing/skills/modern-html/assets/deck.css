@@ -1,0 +1,17 @@
+/* ---------- decks: one absolute slide per screen ---------- */
+#deck { position: fixed; inset: 0; z-index: 4; }
+.slide { position: absolute; inset: 0; display: flex; overflow-x: hidden; overflow-y: auto; overscroll-behavior: contain; visibility: hidden; pointer-events: none;
+  padding: calc(var(--pad) * .8) var(--pad) calc(var(--pad) * .8 + 58px); scrollbar-width: thin; }
+.slide.active, .slide.leaving { visibility: visible; }
+.slide.active { pointer-events: auto; }
+.slide > .wrap { margin: auto; width: min(1340px, 100%); position: relative; }
+html.motion .slide.leaving [data-a], html.motion .slide.leaving .split .ch, html.motion .slide.leaving .split-w .wd { opacity: 0; transform: translateY(-24px) scale(.985); filter: blur(8px); transition-duration: .45s; transition-delay: 0ms; }
+.hud { position: fixed; left: 50%; bottom: 16px; transform: translateX(-50%); z-index: 20; display: flex; align-items: center; gap: 10px; padding: 6px 8px 6px 16px; border-radius: 999px;
+  background: rgba(var(--sf-rgb), .66); border: 1px solid var(--line); -webkit-backdrop-filter: blur(16px); backdrop-filter: blur(16px); font: 500 12px var(--mono); color: var(--muted); }
+.hud b { color: var(--ink); }
+.hud .count { white-space: nowrap; }
+.hud .bar { width: min(220px, 30vw); height: 3px; border-radius: 3px; background: rgba(var(--fg-rgb), .1); overflow: hidden; }
+.hud .bar i { display: block; height: 100%; background: linear-gradient(90deg, var(--c1), var(--c2)); transform-origin: 0 50%; transform: scaleX(var(--p, 0)); transition: transform .6s var(--ease); }
+.flash { position: fixed; inset: 0; z-index: 3; pointer-events: none; opacity: 0; background: radial-gradient(ellipse 80% 70% at 50% 50%, var(--a1), transparent 70%); }
+.flash.go { animation: flash .9s var(--ease) forwards; }
+@keyframes flash { 18% { opacity: 1; } 100% { opacity: 0; } }

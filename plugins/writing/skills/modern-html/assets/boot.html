@@ -1,0 +1,9 @@
+<script>
+  /* runs before first paint: motion flag and theme, so nothing flashes */
+  try { if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('motion'); } catch (e) {}
+  (function () {
+    var t = null;
+    try { t = localStorage.getItem('page-theme'); } catch (e) { /* blocked in sandboxed previews */ }
+    document.documentElement.setAttribute('data-theme', t === 'light' || t === 'dark' ? t : 'light'); /* page default */
+  })();
+</script>

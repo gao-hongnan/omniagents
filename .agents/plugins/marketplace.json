@@ -54,7 +54,7 @@
     {
       "name": "omniagents-writing",
       "source": "./plugins/writing",
-      "description": "Technical writing (Diátaxis modes, Google developer style, STE, Global English), measured-persuasion writing, markdown conventions, and blueprint format-clean HTML/SVG diagram generation",
+      "description": "Technical writing, measured persuasion, Markdown conventions, HTML/SVG diagrams, and modern single-file HTML pages and decks",
       "category": "writing",
       "keywords": [
         "writing",

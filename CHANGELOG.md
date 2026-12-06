@@ -9,6 +9,13 @@ the bump rules and the release workflow.
 
 ## [Unreleased]
 
+### Added
+
+- `omniagents-writing:modern-html` builds offline, single-file HTML pages and
+  slide decks with light and dark themes, reduced-motion support, and particle
+  scenes with a 2D fallback. Includes page and deck templates and a Playwright
+  harness for desktop, phone, and sandboxed preview checks.
+
 ## [1.5.0] - 2026-12-02
 
 ### Added
