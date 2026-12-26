@@ -9,6 +9,8 @@ the bump rules and the release workflow.
 
 ## [Unreleased]
 
+## [1.7.0] - 2026-12-26
+
 ### Added
 
 - `omniagents-writing:ui-design-standards` turns a web project's components,
