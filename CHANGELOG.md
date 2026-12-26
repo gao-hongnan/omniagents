@@ -15,6 +15,10 @@ the bump rules and the release workflow.
   tokens and layout conventions into a `DESIGN.md` guide and links it from the
   project's agent instructions. It includes a contrast calculator and an
   optional Playwright script for screenshots and layout measurements.
+- `omniagents-writing:deslop-ui` helps simplify crowded layouts, repetitive
+  copy and competing actions while keeping important guidance and controls
+  accessible. This independently written skill was inspired by
+  [Grant Evans’s deslop-ui](https://github.com/gwevans/skills/blob/main/skills/deslop-ui/SKILL.md).
 
 ## [1.6.0] - 2026-12-06
 

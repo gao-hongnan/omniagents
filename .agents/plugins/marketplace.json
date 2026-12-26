@@ -54,7 +54,7 @@
     {
       "name": "omniagents-writing",
       "source": "./plugins/writing",
-      "description": "Technical writing, measured persuasion, Markdown conventions, HTML/SVG diagrams, single-file HTML pages and decks, and web UI design standards",
+      "description": "Technical writing, measured persuasion, Markdown conventions, HTML/SVG diagrams, single-file HTML pages and decks, web UI design standards, and UI cleanup with deslop-ui",
       "category": "writing",
       "keywords": [
         "writing",
