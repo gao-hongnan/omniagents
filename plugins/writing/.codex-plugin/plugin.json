@@ -1,7 +1,7 @@
 {
   "name": "omniagents-writing",
   "version": "1.6.0",
-  "description": "Technical writing, measured persuasion, Markdown conventions, HTML/SVG diagrams, and modern single-file HTML pages and decks",
+  "description": "Technical writing, measured persuasion, Markdown conventions, HTML/SVG diagrams, single-file HTML pages and decks, and web UI design standards",
   "author": {
     "name": "GAO Hongnan",
     "email": "hongnangao@gmail.com"

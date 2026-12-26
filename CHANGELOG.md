@@ -9,6 +9,13 @@ the bump rules and the release workflow.
 
 ## [Unreleased]
 
+### Added
+
+- `omniagents-writing:ui-design-standards` turns a web project's components,
+  tokens and layout conventions into a `DESIGN.md` guide and links it from the
+  project's agent instructions. It includes a contrast calculator and an
+  optional Playwright script for screenshots and layout measurements.
+
 ## [1.6.0] - 2026-12-06
 
 ### Added
